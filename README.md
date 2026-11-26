@@ -44,9 +44,9 @@ Combino formación en **análisis y diseño de sistemas, relevamiento de requeri
 | **Lenguajes** | TypeScript, JavaScript, C#, Java, Kotlin, Python, SQL |
 | **Backend & APIs** | Node.js, Express, ASP.NET Core, .NET 8, Web API, Jakarta EE, Servlets, APIs REST, JWT, CORS |
 | **Frontend, Mobile & Desktop** | React, Astro, Tailwind CSS, Blazor WASM, Jetpack Compose (Android), React Native, WinForms, JSP |
-| **Bases de Datos & ORMs** | PostgreSQL, SQL Server, MySQL, SQLite, Prisma, Entity Framework Core, Dapper, SQLAlchemy |
-| **Análisis, Arquitectura & Calidad** | Análisis de Sistemas, Relevamiento de Requerimientos, Clean Architecture, MVVM, MVC, Monorepos (Turborepo), Scrum, Kanban, Testing (JUnit, Vitest, Jest, Playwright) |
-| **DevOps & Automatización** | Git, GitHub, Docker, CI/CD, Vercel, Railway, Postman, OpenCV, Tesseract OCR, PyPDF2 |
+| **Bases de Datos & ORMs** | PostgreSQL, SQL Server, MySQL, SQLite, Firebase / Firestore, Prisma, Entity Framework Core, Dapper, SQLAlchemy |
+| **Análisis, Arquitectura & Calidad** | Análisis de Sistemas, Relevamiento de Requerimientos, Clean Architecture, MVVM, MVC, Monorepos (pnpm, Turborepo), Scrum, Kanban, Testing (JUnit, Vitest, Jest, Playwright) |
+| **DevOps & Automatización** | Git, GitHub, Docker, CI/CD, SonarCloud, Vercel, Railway, Postman, OpenCV, Tesseract OCR, PyPDF2 |
 
 <div align="center">
     <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TS"/>
@@ -68,42 +68,49 @@ Combino formación en **análisis y diseño de sistemas, relevamiento de requeri
 
 ## 🚀 Proyectos y Experiencia Destacada
 
-### 📱 1. [TimeLens — Analítica de Uso y Bienestar Digital (Android)](https://github.com/martin-ratti/TimeLens)
+### 🎓 1. [Tracker UTN Sistemas · Plan 2023 (FRRo)](https://github.com/martin-ratti/tracker-ing-sist) — [Web en Producción](https://utn-sistemas-frro.web.app)
+Plataforma web interactiva en producción para estudiantes de **Ingeniería en Sistemas de Información (UTN FRRo)** que permite planificar la carrera, visualizar correlatividades y hacer seguimiento académico en tiempo real.
+* **Stack:** React 19, TypeScript, Node.js, Express, Firebase / Firestore, pnpm Monorepo, Playwright, Resend, SonarCloud.
+* **Destacado:** Grafo interactivo de correlatividades con modo Camino Crítico, malla curricular por niveles, agenda de mesas de finales con recordatorios automáticos por email, generación de ficha curricular oficial en PDF vectorial y suite de tests E2E.
+
+---
+
+### 📱 2. [TimeLens — Analítica de Uso y Bienestar Digital (Android)](https://github.com/martin-ratti/TimeLens)
 Aplicación nativa Android **100% local y offline** desarrollada en **Kotlin** y **Jetpack Compose (Material 3)** para monitorear hábitos digitales con privacidad total.
 * **Stack:** Kotlin, Jetpack Compose, Material 3, Clean Architecture, MVVM, JUnit.
 * **Destacado:** Dashboard de KPIs diarios en tiempo real, límites configurables por aplicación, gráficos de tendencias semanales en Canvas y suite de **66 tests unitarios** pasando en JVM.
 
 ---
 
-### 🛒 2. [PCFIX — Plataforma E-Commerce & Business Intelligence (Monorepo)](https://github.com/martin-ratti/PCFIX-Baru)
+### 🛒 3. [PCFIX — Plataforma E-Commerce & Business Intelligence (Monorepo)](https://github.com/martin-ratti/PCFIX-Baru)
 Digitalización integral de servicio técnico y plataforma e-commerce diseñada como **monorepo**, combinando tienda online, gestión de usuarios, panel administrativo y módulo de **Business Intelligence (BI)**.
 * **Stack:** Astro, React, TypeScript, Node.js, Express, PostgreSQL, Prisma, Docker.
 * **Destacado:** Integración con WhatsApp API, despliegue productivo con dominio `.com.ar` + DNS + SSL y entorno containerizado con Docker.
 
 ---
 
-### 🏪 3. [Zenith POS — Sistema de Punto de Venta Modular](https://github.com/martin-ratti/Landing-Zenith)
+### 🏪 4. [Zenith POS — Sistema de Punto de Venta Modular](https://github.com/martin-ratti/Landing-Zenith)
 Sistema POS integral construido bajo **Clean Architecture**, con aplicación nativa de escritorio en **C#/.NET** y landing web en **Astro**.
 * **Stack:** C#, .NET, SQLite, Clean Architecture, Astro, Tailwind CSS.
 * **Destacado:** Personalización *white-label*, control de licencias por Hardware ID y operación **100% offline**.
 
 ---
 
-### 🎮 4. [BuyJugador — Sistema Multicapa de Gestión de Inventario y Ventas](https://github.com/agussantinelli/ProyectoIDE-BuyJugador)
+### 🎮 5. [BuyJugador — Sistema Multicapa de Gestión de Inventario y Ventas](https://github.com/agussantinelli/ProyectoIDE-BuyJugador)
 Solución multicapa con clientes **Web (Blazor WASM)** y **Desktop (WinForms)** consumiendo una API REST compartida.
 * **Stack:** C#, .NET 8, ASP.NET Core, Blazor WebAssembly, WinForms, SQL Server, EF Core.
 * **Destacado:** Autenticación JWT compartida, control de stock y generación de reportes y gráficos.
 
 ---
 
-### 🤝 5. [ImpulsaMe — Plataforma Web de Crowdfunding](https://github.com/martin-ratti/ProyectoJava-Crowdfunding)
+### 🤝 6. [ImpulsaMe — Plataforma Web de Crowdfunding](https://github.com/martin-ratti/ProyectoJava-Crowdfunding)
 Sistema web para publicación y financiamiento de proyectos con arquitectura **MVC** pura, moderación por roles y persistencia relacional.
 * **Stack:** Java, Jakarta EE, Servlets, JSP, MySQL, JDBC/DAO, Stripe, Maven.
 * **Destacado:** Control de acceso por roles (RBAC) e integración de pagos con Stripe.
 
 ---
 
-### ⚙️ 6. Automatización y Visión Artificial en Python
+### ⚙️ 7. Automatización y Visión Artificial en Python y Mobile
 * **[MergeEtiquetas](https://github.com/martin-ratti/MergeEtiquetas):** Aplicación de escritorio (Python, PyPDF2, Tkinter) para automatizar la fusión y ordenamiento masivo de PDFs para impresión de etiquetas.
 * **[Extractor OCR](https://github.com/martin-ratti/Extractor-OCR-Python):** Herramienta de escritorio con **OpenCV y Tesseract OCR** para extraer automáticamente texto resaltado de imágenes y carpetas completas.
 * **[MetinForge](https://github.com/martin-ratti/MetinForge):** Utilidad desktop en Python con PyQt6 y SQLAlchemy para gestión masiva de cuentas y temporizadores.
