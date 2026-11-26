@@ -1,5 +1,5 @@
 <div align="center">
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=1B365D&height=250&section=header&text=Mart%C3%ADn%20Ratti&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Ing.%20en%20Sistemas%20(UTN%20FRRo)%20%7C%20Full%20Stack%20%26%20An%C3%A1lisis%20de%20Sistemas&descAlignY=57&descAlign=50" alt="Martín Ratti Header"/>
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=1B365D&height=250&section=header&text=Martin%20Ratti&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Ing.%20en%20Sistemas%20%7C%20Full%20Stack%20y%20Analisis%20de%20Sistemas&descAlignY=57&descAlign=50" alt="Martin Ratti Header"/>
 </div>
 
 <div align="center">
